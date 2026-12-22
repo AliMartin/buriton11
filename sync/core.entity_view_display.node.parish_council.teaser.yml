@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.parish_council.field_year
     - node.type.parish_council
   module:
-    - text
+    - text_with_summary
     - user
 id: node.parish_council.teaser
 targetEntityType: node

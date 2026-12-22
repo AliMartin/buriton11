@@ -9,7 +9,6 @@ page:
   403: /home
   404: /node/874
   front: /home
-admin_compact_mode: false
 weight_select_max: 100
 default_langcode: en
 mail_notification: null

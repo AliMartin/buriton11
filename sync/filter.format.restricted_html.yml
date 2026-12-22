@@ -20,7 +20,7 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<br> <p> <cite> <blockquote cite> <ul type> <ol type start> <strong> <em> <code> <li>'
+      allowed_html: '<blockquote cite> <br> <cite> <code> <em> <li> <ol type start> <p> <strong> <ul type>'
       filter_html_help: true
       filter_html_nofollow: true
   filter_html_image_secure:

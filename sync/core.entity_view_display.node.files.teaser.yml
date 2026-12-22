@@ -11,7 +11,7 @@ dependencies:
     - field.field.node.files.upload
     - node.type.files
   module:
-    - text
+    - text_with_summary
     - user
 id: node.files.teaser
 targetEntityType: node

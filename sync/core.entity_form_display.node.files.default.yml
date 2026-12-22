@@ -13,7 +13,7 @@ dependencies:
     - comment
     - file
     - path
-    - text
+    - text_with_summary
 id: node.files.default
 targetEntityType: node
 bundle: files
@@ -108,5 +108,10 @@ content:
     region: content
     settings:
       progress_indicator: throbber
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }
