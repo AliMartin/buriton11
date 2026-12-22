@@ -1,5 +1,3 @@
-**Local upgrade completed: Drupal 11.4.13 (24 November 2026).** See [development history and verification](docs/local-upgrade-2026-11-24/README.md) and [upgrade progress](docs/upgrade-progress.md).
-
 <img alt="Drupal Logo" src="https://www.drupal.org/files/Wordmark_blue_RGB.png" height="60px">
 
 Drupal is an open source content management platform supporting a variety of
